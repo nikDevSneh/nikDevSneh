@@ -1,4 +1,5 @@
 Nikhil Raj
+
 I am a passionate Computer Science and Engineering student with a strong interest in **Java Development, Python programming, Artificial Intelligence, and Data Analytics**. I enjoy building efficient software solutions, solving real-world problems, and continuously expanding my technical knowledge. I am always eager to learn emerging technologies, work on innovative projects, and enhance my problem-solving skills while growing as a software engineer.<br>
 
 
